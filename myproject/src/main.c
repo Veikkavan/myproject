@@ -1,5 +1,5 @@
 //Ryhmä: Veikka Vänttilä, Oona Latomaa, Joona Mäkilä
-//pisteiden jako: 
+//pisteiden jako: TBD
 
 #include <stdio.h>
 #include <string.h>
@@ -226,4 +226,5 @@ int main() {
     // Käynnistetään FreeRTOS-ajastin (ei palauta)
     vTaskStartScheduler();
     return 0;
+
 }
